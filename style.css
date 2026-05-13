@@ -1,0 +1,55 @@
+body{
+    background-image: url('https://i.pinimg.com/1200x/79/d0/aa/79d0aad6e76470aa0ceb2189d5e529f0.jpg');
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.one{
+    width: 260px;
+    background-color: white;
+    padding: 20px;
+}
+
+.one h1{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.inone{
+    display: flex;
+    gap: 5px;
+}
+
+#inp{
+    width: 180px;
+    height: 30px;
+    padding-left: 10px;
+    border: 2px solid teal;
+    outline: none;
+}
+
+button{
+    width: 60px;
+    background-color: rgb(1, 44, 44);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.text ul{
+    background-color: rgb(84, 167, 255);
+    color: white;
+    padding: 10px;
+    list-style: none;
+    margin-top: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.text ul i{
+    cursor: pointer;
+}
